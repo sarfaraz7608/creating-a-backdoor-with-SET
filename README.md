@@ -48,20 +48,16 @@ It shows the following screen in which the option Google can be selected:
 
 SET starts my Kali Linux Webserver on port 80, with the fake Google account login page. The setup is done:
 ## OUTPUT
-![Alt text](img7.png)
-
+![Alt text](img/img7.png)
 In windows IE, on giving the url http://192.168.1.2 (use appropriate IP address), the fake Google page is displayed. The victim can enter the username and password
 ## OUTPUT
-![Alt text](img8.png)
-
+![Alt text](img/img8.png)
 SET logs the information regarding the Google credentials:
 ## OUTPUT
-![Alt text](img9.png)
-
+![Alt text](img/img9.png)
 SET logs the information in the xml file under /root/.set directory:
 ## OUTPUT
-![Alt text](img10.png)
-
+![Alt text](img/img10.png)
 ## RESULT:
 The Social Engineering Toolkit (SET) is used to create backdoor is  examined successfully
 
